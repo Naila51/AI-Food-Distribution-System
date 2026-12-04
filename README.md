@@ -1,5 +1,9 @@
 # FoodLoop AI — Smart Food Rescue & Waste Prediction Platform
 
+Live Demo : https://ai-food-distribution-system-sz9f4lbappkkjugcmqnrxc5.streamlit.app/
+
+Video : https://youtu.be/7CiCKD2CUwI
+
 FoodLoop AI is an intelligent food rescue and surplus management ecosystem that forecasts excess food before it occurs and coordinates real-time dispatch to nearby food banks, shelters, and community kitchens.
 
 ## Inspiration
